@@ -1,0 +1,39 @@
+[
+  { 
+    "_id": { "$oid": "664300000000000000000101" }, 
+    "name": "Admin Tester", 
+    "email": "admin@test.com", 
+    "password": "$2a$10$Qj2g5Lp0ZqR3QY2zLwY6y.V8mP8tW.gO5J5.E3gH4D6I8c4C8b7a9",
+    "role": "admin",
+    "address": { "street": "100 Đường Nội Bộ", "city": "TP. Hồ Chí Minh", "phone": "0987123456" }
+  },
+  { 
+    "_id": { "$oid": "664300000000000000000102" }, 
+    "name": "Khách hàng Mua sắm", 
+    "email": "user@test.com", 
+    "password": "$2a$10$Qj2g5Lp0ZqR3QY2zLwY6y.V8mP8tW.gO5J5.E3gH4D6I8c4C8b7a9",
+    "role": "user",
+    "address": { "street": "345 Đường Hoa AR", "city": "Hà Nội", "phone": "0912345678" }
+  },
+  { 
+    "_id": { "$oid": "664300000000000000000103" }, 
+    "name": "User đánh giá A", 
+    "email": "review1@test.com", 
+    "password": "$2a$10$Qj2g5Lp0ZqR3QY2zLwY6y.V8mP8tW.gO5J5.E3gH4D6I8c4C8b7a9",
+    "role": "user"
+  },
+  { 
+    "_id": { "$oid": "664300000000000000000104" }, 
+    "name": "User đánh giá B", 
+    "email": "review2@test.com", 
+    "password": "$2a$10$Qj2g5Lp0ZqR3QY2zLwY6y.V8mP8tW.gO5J5.E3gH4D6I8c4C8b7a9",
+    "role": "user"
+  },
+  { 
+    "_id": { "$oid": "664300000000000000000105" }, 
+    "name": "User Giỏ hàng", 
+    "email": "cart@test.com", 
+    "password": "$2a$10$Qj2g5Lp0ZqR3QY2zLwY6y.V8mP8tW.gO5J5.E3gH4D6I8c4C8b7a9",
+    "role": "user"
+  }
+]

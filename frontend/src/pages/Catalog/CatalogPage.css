@@ -1,0 +1,378 @@
+@import url('https://fonts.googleapis.com/css2?family=Bona+Nova:ital,wght@0,400;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap'); /* Font chữ viết tay cho tên hoa */
+
+:root {
+  --primary-color: #CC9600;
+  --bg-pastel: #F6F1E7;
+  --btn-pink: #E55473;
+  --btn-pink-hover: #B52D4B;
+}
+
+.catalog-page {
+  min-height: 100vh;
+  background-color: var(--bg-pastel);
+}
+
+.catalog-main {
+  padding-top: 80px;
+}
+
+/* --- HERO SECTION --- */
+.catalog-hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  color: #FAF3DD;
+  padding: 80px 0;
+  min-height: 100vh;
+}
+
+.catalog-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    linear-gradient(rgba(218, 239, 222, 0.5), rgba(34, 48, 8, 0.5)),
+    var(--catalog-bg) center 50%/cover;
+  z-index: 0;
+  transform: translateY(0);
+  animation: parallax 20s ease-in-out infinite;
+}
+
+.ctp-hero-content {
+  position: relative;
+  z-index: 1;
+  padding: 0 20px;
+}
+
+.ctp-hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 64px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  background: linear-gradient(135deg, #406300 0%, #223008 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.ctp-title-line {
+  display: block;
+  opacity: 0;
+  animation: fadeInUp 1s ease forwards;
+}
+
+.ctp-title-line:nth-child(1) {
+  animation-delay: 0.3s;
+}
+
+.ctp-title-line:nth-child(2) {
+  animation-delay: 0.6s;
+}
+
+.ctp-highlight {
+  background: linear-gradient(135deg, #406300 0%, #223008 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  position: relative;
+}
+
+.ctp-highlight::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 30px;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #406300, transparent);
+  animation: shimmer 2s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+
+.ctp-hero-subtitle {
+  font-family: 'Quicksand', sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  color: #FAF3DD;
+  margin-bottom: 30px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Search Box */
+.ctp-hero-search-box {
+  position: relative;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.ctp-hero-search-box input {
+  width: 100%;
+  padding: 15px 20px 15px 50px;
+  border-radius: 30px;
+  border: 2px solid #ccc;
+  outline: none;
+  font-family: 'Quicksand', sans-serif;
+  font-size: 16px;
+  background: #FAF3DD;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.ctp-hero-search-box input:focus {
+  border: 2px solid #406300;
+}
+
+.ctp-hero-search-box .ctp-search-icon {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
+}
+
+/* --- CATALOG CONTENT --- */
+.catalog-content {
+  padding: 50px 20px 100px;
+  background: linear-gradient(to bottom, #DAEFDE, #FAF3DD);
+}
+
+.ctp-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Filters */
+.ctp-category-filters {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+}
+
+.ctp-filter-btn {
+  padding: 10px 25px;
+  border: 2px solid #406300;
+  background: transparent;
+  color: #406300;
+  border-radius: 25px;
+  cursor: pointer;
+  font-family: 'Quicksand', sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.ctp-filter-btn:hover, .ctp-filter-btn.active {
+  background: #406300;
+  color: #FAF3DD;
+}
+
+/* --- PRODUCT GRID --- */
+.ctp-product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+/* Card Style */
+.ctp-product-card {
+  width: 100%;
+  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.ctp-product-card:hover {
+  transform: translateY(-10px);
+}
+
+.ctp-product-img-wrapper {
+  width: 100%;
+  height: 350px;
+  padding: 15px 0;
+  background: linear-gradient(180deg, #d3cce3 0%, #e9e4f0 100%);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.ctp-product-card:nth-child(3n+1) .ctp-product-img-wrapper {
+  background: linear-gradient(180deg, #fad0c4 0%, #ffd1ff 100%);
+}
+.ctp-product-card:nth-child(3n+2) .ctp-product-img-wrapper {
+  background: linear-gradient(180deg, #f6d365 0%, #fda085 100%);
+}
+.ctp-product-card:nth-child(3n+3) .ctp-product-img-wrapper {
+  background: linear-gradient(180deg, #e0c3fc 0%, #8ec5fc 100%);
+}
+.ctp-product-card:nth-child(3n+4) .ctp-product-img-wrapper {
+  background: linear-gradient(-44deg, #FF6666 0%, #BEE49D 100%);
+}
+.ctp-product-card:nth-child(3n+5) .ctp-product-img-wrapper {
+  background: linear-gradient(0deg, #d0ffd9 0%, #FAF3DD 100%);
+}
+.ctp-product-card:nth-child(3n+6) .ctp-product-img-wrapper {
+  background: linear-gradient(43deg, #FFB3FF 0%, #BEE49D 100%);
+}
+
+.ctp-product-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.5s ease;
+  filter: drop-shadow(0 10px 10px rgba(0,0,0,0.2));
+}
+
+.ctp-product-card:hover .ctp-product-img-wrapper img {
+  transform: scale(1.1);
+}
+
+.ctp-product-info {
+  text-align: center;
+  width: 100%;
+}
+
+.ctp-product-title {
+  font-family: "Allura", cursive;
+  font-size: 36px;
+  color: #2E4A42;
+  margin: 0 0 5px 0;
+  font-weight: 400;
+}
+
+.ctp-product-price {
+  font-family: "Amarante", serif;
+  font-size: 24px;
+  font-weight: bold;
+  color: #2E4A42;
+  margin: 0 0 15px 0;
+}
+
+.ctp-add-to-cart-btn {
+  background-color: var(--btn-pink);
+  color: #FAF3DD;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 20px;
+  font-family: 'Quicksand', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 0 auto;
+  transition: background 0.3s;
+  box-shadow: 0 4px 10px rgba(232, 106, 120, 0.4);
+}
+
+.ctp-add-to-cart-btn:hover {
+  background-color: var(--btn-pink-hover);
+  transform: translateY(-2px);
+}
+
+.ctp-btn-icon {
+  font-size: 16px;
+}
+
+.view-details-tag {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background: linear-gradient(135deg, #406300, #223008);
+  color: #FAF3DD;
+  padding: 15px 25px;
+  border-top-left-radius: 20px;
+  font-family: 'Quicksand', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+
+  transform: translate(100%, 90%); 
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  z-index: 10;
+}
+
+.ctp-product-card:hover .view-details-tag {
+  transform: translate(0, 0);
+}
+
+/* 3. Style cho Model Viewer (nếu cần chỉnh thêm) */
+model-viewer {
+  width: 100%;
+  height: 100%;
+  --poster-color: transparent;
+  background-color: transparent;
+}
+
+.ctp-load-more-container {
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: -50px;
+}
+
+.ctp-load-more-btn {
+  padding: 12px 20px;
+  background-color: transparent;
+  border: 2px solid #406300;
+  color: #406300;
+  font-family: 'Quicksand', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.ctp-load-more-btn:hover {
+  background-color: #406300;
+  color: #FAF3DD;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(34, 48, 8, 0.2);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .ctp-hero-title {
+    font-size: 2.5rem;
+  }
+  .ctp-product-grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 20px;
+  }
+  .ctp-product-img-wrapper {
+    height: 200px;
+  }
+  .ctp-product-title {
+    font-size: 22px;
+  }
+  .ctp-product-price {
+    font-size: 18px;
+  }
+}

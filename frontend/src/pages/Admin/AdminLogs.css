@@ -1,0 +1,316 @@
+/* AdminLogs.css - Chrysalis Theme */
+:root {
+    --chrysalis-primary: #9D7B5D; /* Màu nâu nhạt sang trọng */
+    --chrysalis-secondary: #C9A87A; /* Màu vàng đồng */
+    --chrysalis-light: #F8F5F1; /* Màu nền nhẹ nhàng */
+    --chrysalis-dark: #3E2C1F; /* Màu nâu đậm */
+    --chrysalis-accent: #A1856D; /* Màu trung tính */
+    --chrysalis-success: #7DA87B; /* Xanh lá nhẹ */
+    --chrysalis-info: #6A8EAE; /* Xanh dương nhạt */
+    --chrysalis-warning: #D4A76A; /* Cam vàng */
+    --chrysalis-danger: #C97B7B; /* Đỏ nhạt */
+}
+
+/* Container chính với theme Chrysalis */
+.admin-logs-container {
+    padding: 25px 30px;
+    background: linear-gradient(135deg, #F8F5F1 0%, #F0EBE3 100%);
+    min-height: 100vh;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    color: #3E2C1F;
+}
+
+/* Header */
+.admin-logs-container h2 {
+    color: var(--chrysalis-dark);
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 3px solid var(--chrysalis-secondary);
+    font-weight: 600;
+    font-size: 28px;
+    position: relative;
+}
+
+.admin-logs-container h2::after {
+    content: '';
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+    width: 80px;
+    height: 3px;
+    background: var(--chrysalis-primary);
+}
+
+.admin-logs-container h3 {
+    color: var(--chrysalis-dark);
+    margin: 25px 0 15px;
+    font-weight: 500;
+    font-size: 20px;
+}
+
+/* --- PHẦN THẺ THỐNG KÊ (Stats Summary) --- */
+.stats-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+/* Style cho từng thẻ card trong phần summary */
+.stats-summary > div {
+    background: white;
+    border-radius: 12px;
+    padding: 25px 20px;
+    box-shadow: 0 4px 20px rgba(157, 123, 93, 0.08);
+    text-align: center;
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    border: 1px solid rgba(157, 123, 93, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.stats-summary > div::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--chrysalis-primary), var(--chrysalis-secondary));
+}
+
+.stats-summary > div:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 30px rgba(157, 123, 93, 0.15);
+}
+
+.stats-summary h3 {
+    font-size: 13px;
+    color: var(--chrysalis-accent);
+    margin: 0 0 12px 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.stats-summary p {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--chrysalis-dark);
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* --- PHẦN BẢNG CHI TIẾT (Table) --- */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(157, 123, 93, 0.1);
+    border: 1px solid rgba(157, 123, 93, 0.1);
+}
+
+thead {
+    background: linear-gradient(90deg, var(--chrysalis-dark), var(--chrysalis-primary));
+    color: white;
+}
+
+thead th {
+    padding: 18px 20px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+thead th:last-child {
+    border-right: none;
+}
+
+tbody tr {
+    border-bottom: 1px solid rgba(157, 123, 93, 0.08);
+    transition: background-color 0.2s ease;
+}
+
+tbody tr:last-child {
+    border-bottom: none;
+}
+
+tbody tr:hover {
+    background-color: rgba(249, 245, 240, 0.7);
+}
+
+td {
+    padding: 16px 20px;
+    color: #5A4738;
+    font-size: 14px;
+    vertical-align: middle;
+    border-right: 1px solid rgba(157, 123, 93, 0.05);
+}
+
+td:last-child {
+    border-right: none;
+}
+
+/* Style cho cột thông tin người dùng */
+.user-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.user-info strong {
+    color: var(--chrysalis-dark);
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.user-info small {
+    color: var(--chrysalis-accent);
+    font-size: 12px;
+    font-style: normal;
+}
+
+/* --- BADGES (MÀU SẮC CHO CÁC LOẠI HÀNH VI) --- */
+.badge {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    min-width: 100px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+/* Màu chủ đạo theo theme Chrysalis */
+.badge-LOGIN {
+    background: linear-gradient(135deg, #6A8EAE 0%, #8BA8C7 100%);
+    color: white;
+    border: none;
+}
+
+.badge-VIEW_PRODUCT {
+    background: linear-gradient(135deg, #7DA87B 0%, #9BC699 100%);
+    color: white;
+    border: none;
+}
+
+.badge-ADD_TO_CART {
+    background: linear-gradient(135deg, #D4A76A 0%, #E8C28C 100%);
+    color: white;
+    border: none;
+}
+
+.badge-CHECKOUT {
+    background: linear-gradient(135deg, #C97B7B 0%, #E0A0A0 100%);
+    color: white;
+    border: none;
+}
+
+.badge-LOGOUT {
+    background: linear-gradient(135deg, #A1856D 0%, #BDA28A 100%);
+    color: white;
+    border: none;
+}
+
+.badge-unknown {
+    background: linear-gradient(135deg, #B0B0B0 0%, #D0D0D0 100%);
+    color: white;
+    border: none;
+}
+
+/* --- LOADING SPINNER --- */
+.loading-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+}
+
+.loading-spinner {
+    width: 50px;
+    height: 50px;
+    border: 4px solid rgba(157, 123, 93, 0.2);
+    border-radius: 50%;
+    border-top-color: var(--chrysalis-primary);
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* --- RESPONSIVE DESIGN --- */
+@media (max-width: 1024px) {
+    .stats-summary {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .admin-logs-container {
+        padding: 15px;
+    }
+    
+    .stats-summary {
+        grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+        gap: 15px;
+    }
+    
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    
+    .badge {
+        min-width: 80px;
+        padding: 5px 10px;
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .stats-summary {
+        grid-template-columns: 1fr;
+    }
+    
+    .stats-summary > div {
+        padding: 20px 15px;
+    }
+    
+    .stats-summary p {
+        font-size: 28px;
+    }
+    
+    thead th, td {
+        padding: 12px 15px;
+    }
+}
+
+/* --- CUSTOM SCROLLBAR --- */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(157, 123, 93, 0.1);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--chrysalis-accent);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--chrysalis-primary);
+}

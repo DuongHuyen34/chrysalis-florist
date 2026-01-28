@@ -1,0 +1,665 @@
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Bellota+Text:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Petrona:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+
+:root {
+    --accent: #efe3c8;
+    --dark: #4b352a;
+    --bg: #EFE3C8;
+    --light-bg: #FAF3DD;
+    --text: #333333;
+    --border: #e0e0e0;
+    --primary: #CC9600;
+    --primary-hover: #a67b0d;
+    --brand-green: #406300;
+    --brand-light-green: #619500;
+}
+
+.acp-container {
+    min-height: 100vh;
+}
+
+.acp-username-page {
+    padding: 0;
+    margin-top: 50px;
+    background: var(--light-bg);
+    background-size: contain;
+    overflow-x: hidden;
+}
+
+.acp-nav {
+    position: relative;
+    text-align: center;
+    color: white;
+}
+
+.acp-nav-background {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    object-position: 10% 30%;
+    opacity: 0.7;
+}
+
+.acp-nav .acp-content {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-60%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Avatar Container */
+.acp-avatar-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.acp-user-avatar {
+    width: 170px;
+    height: 170px;
+    margin-bottom: 10px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+.acp-change-avatar-btn {
+    background-color: var(--light-bg);
+    color: var(--brand-green);
+    border: 3px solid var(--brand-green);
+    padding: 6px 15px;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.acp-change-avatar-btn:hover {
+    background-color: var(--brand-green);
+    color: #FAF3DD;
+    border: 3px solid #FAF3DD;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.acp-nav h1 {
+    font-family: 'Alegreya', serif;
+    font-size: 36px;
+    color: white;
+    margin: 0;
+}
+
+.acp-account-container {
+    display: flex;
+}
+
+.acp-sidebar {
+    flex: 1;
+    padding: 20px;
+    color: var(--dark);
+}
+
+.acp-sidebar h1 {
+    font-family: 'Alegreya', serif;
+    font-size: 32px;
+    font-weight: 400;
+    margin-left: 40px;
+    margin-bottom: 10px;
+}
+
+.acp-sidebar-menu {
+    margin-left: 40px;
+    list-style-type: none;
+    padding: 0;
+}
+
+.acp-sidebar-menu li {
+    font-family: 'Alegreya', serif;
+    font-size: 24px;
+    color: var(--brand-green);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: all 0.3s ease;
+    padding: 8px 0;
+}
+
+.acp-sidebar-menu li:hover {
+    font-weight: bold;
+}
+
+.acp-sidebar-menu li.acp-active {
+    font-weight: bold;
+    color: var(--brand-light-green);
+}
+
+.acp-menu-icon {
+    font-size: 30px;
+    width: 30px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.acp-divider {
+    width: 3px;
+    background: linear-gradient(to top, var(--brand-light-green), var(--brand-green), var(--brand-light-green));;
+    height: 550px;
+    margin-top: 100px;
+    margin-left: -50px;
+}
+
+.acp-main-content {
+    margin-top: 80px;
+    margin-left: 100px;
+    flex: 3;
+    padding: 20px;
+}
+
+.acp-profile-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+
+.acp-form-group {
+    display: flex;
+    flex-direction: column;
+    max-width: 700px;
+}
+
+label {
+    font-family: 'Alegreya', serif;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: var(--dark);
+}
+
+.acp-input {
+    padding: 15px 20px;
+    border-radius: 5px;
+    border: 1px solid var(--brand-green);
+    background-color: #DAEFDE;
+    color: #666;
+    font-family: "Quicksand", sans-serif;
+    font-size: 16px;
+}
+
+.acp-input:focus {
+    outline: none;
+    border: 3px solid var(--brand-green);
+}
+
+.acp-input::placeholder {
+    color: #666;
+    font-family: "Quicksand", sans-serif;
+    font-size: 16px;
+    opacity: 0.8;
+    transition: all 0.3s ease;
+}
+
+.acp-input:focus::placeholder {
+    color: var(--light-bg);
+}
+
+.acp-gender {
+    flex-direction: row !important;
+    gap: 30px;
+    align-items: center;
+}
+
+.acp-gender-options {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.acp-gender-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Alegreya', serif;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+input[type="radio"] {
+    appearance: none;
+    width: 25px;
+    height: 25px;
+    background-color: var(--brand-green);
+    border-radius: 50%;
+    outline: none;
+    cursor: pointer;
+}
+
+input[type="radio"]:checked {
+    background-color: #223008;
+    border: 3px solid var(--primary);
+}
+
+/* Button Group */
+.acp-button-group {
+    flex-direction: row !important;
+    justify-content: flex-end;
+    gap: 20px;
+}
+
+.acp-submit-btn {
+    background-color: var(--brand-green);
+    color: #FAF3DD;
+    border: none;
+    padding: 10px 50px;
+    font-family: 'Alegreya', serif;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 25px;
+    cursor: pointer;
+    align-self: flex-end;
+    margin-top: 20px;
+}
+
+.acp-submit-btn:hover {
+    background-color: #223008;
+    color: var(--light-bg);
+}
+
+.acp-cancel-btn {
+    background-color: transparent;
+    color: var(--brand-green);
+    border: 2px solid var(--brand-green);
+    padding: 5px 30px;
+    font-family: 'Alegreya', serif;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 25px;
+    margin-top: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.acp-cancel-btn:hover {
+    background-color: var(--brand-green);
+    color: var(--light-bg);
+    border: 2px solid var(--primary);
+}
+
+/*Library*/
+.acp-library-tabs {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    overflow-x: auto;
+}
+
+.acp-library-tab-btn {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 12px 16px;
+    margin-top: 5px;
+    border: none;
+    background: var(--brand-light-green);
+    border: 2px solid var(--brand-light-green);
+    color: var(--light-bg);
+    font-family: 'Quicksand', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    border-radius: 25px;
+    cursor: pointer;
+    white-space: nowrap; 
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+.acp-tab-icon {
+    font-size: 22px;
+    display: flex; 
+    align-items: center;
+}
+
+.acp-library-tab-btn:hover:not(.acp-tab-active) {
+    background-color: #FAF3DD;
+    color: var(--brand-green);
+    border: 2px solid var(--brand-green);
+}
+
+.acp-library-tab-btn.acp-tab-active {
+    background-color: var(--brand-green);
+    color: var(--light-bg);
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(34, 48, 8, 0.5);
+}
+
+.acp-content-divider {
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(to right, var(--primary), var(--dark), var(--primary));
+    margin-bottom: 30px;
+    border-radius: 5px;
+}
+
+/* Library Content Styles */
+.acp-library-content {
+    width: 100%;
+    max-width: 800px;
+}
+
+
+/* --- CẬP NHẬT MỚI: ORDER HISTORY STYLES (Card Layout) --- */
+
+.acp-orders-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Khoảng cách giữa các card */
+}
+
+/* Khối thẻ đơn hàng */
+.acp-order-card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    border: 1px solid #eaeaea;
+    overflow: hidden;
+    transition: all 0.2s ease;
+}
+
+.acp-order-card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transform: translateY(-2px);
+    border-color: var(--primary);
+}
+
+/* 1. HEADER */
+.acp-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    border-bottom: 1px solid #f0f0f0;
+    background-color: #fafafa;
+}
+
+.acp-header-left {
+    display: flex;
+    gap: 10px;
+    align-items: baseline;
+}
+
+.acp-order-id {
+    font-weight: 700;
+    color: var(--dark);
+    font-family: 'Quicksand', sans-serif;
+}
+
+.acp-order-date {
+    color: #888;
+    font-size: 14px;
+    padding-left: 10px;
+    border-left: 1px solid #ccc;
+    font-family: 'Quicksand', sans-serif;
+}
+
+/* STATUS BADGES - Màu sắc trạng thái */
+.acp-status-badge {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-block;
+    white-space: nowrap;
+    font-family: 'Quicksand', sans-serif;
+}
+
+/* Chờ thanh toán */
+.status-awaiting-payment, .status-pending {
+    background-color: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeeba;
+}
+
+/* Đang xử lý */
+.status-processing {
+    background-color: #cce5ff;
+    color: #004085;
+    border: 1px solid #b8daff;
+}
+
+/* Đang giao */
+.status-shipped, .status-shipping {
+    background-color: #d1ecf1;
+    color: #0c5460;
+    border: 1px solid #bee5eb;
+}
+
+/* Hoàn thành */
+.status-delivered, .status-completed {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+/* Đã hủy */
+.status-cancelled {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* 2. BODY - Danh sách sản phẩm */
+.acp-card-body {
+    padding: 0 20px;
+}
+
+.acp-item-row {
+    display: flex;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #f5f5f5;
+}
+
+.acp-item-row:last-child {
+    border-bottom: none;
+}
+
+.acp-item-img-wrapper {
+    position: relative;
+    width: 70px;
+    height: 70px;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.acp-item-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.acp-item-qty {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background: rgba(0,0,0,0.6);
+    color: #fff;
+    font-size: 10px;
+    padding: 2px 6px;
+    border-top-left-radius: 4px;
+    font-family: 'Quicksand', sans-serif;
+}
+
+.acp-item-details {
+    flex: 1;
+    padding: 0 15px;
+}
+
+.acp-item-name {
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+    margin: 0;
+    font-family: 'Alegreya', serif;
+}
+
+.acp-item-price {
+    font-weight: 600;
+    color: var(--primary); /* Màu vàng/cam chủ đạo */
+    font-family: 'Quicksand', sans-serif;
+}
+
+/* 3. FOOTER - Tổng tiền và Nút */
+.acp-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #fff;
+    border-top: 1px solid #f0f0f0;
+}
+
+.acp-total-section {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #555;
+    font-family: 'Quicksand', sans-serif;
+}
+
+.acp-total-price {
+    font-size: 18px;
+    font-weight: 700;
+    color: #B93131; /* Màu đỏ nổi bật cho tiền */
+}
+
+.acp-action-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+/* Button Styles */
+.btn-primary-solid {
+    background-color: var(--brand-green);
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+    font-family: 'Quicksand', sans-serif;
+    transition: 0.2s;
+}
+
+.btn-primary-solid:hover {
+    background-color: #223008;
+}
+
+.btn-outlined-danger {
+    background-color: transparent;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Quicksand', sans-serif;
+    transition: 0.2s;
+}
+
+.btn-outlined-danger:hover {
+    background-color: #f8d7da;
+    border-color: #721c24;
+}
+
+/* Empty State */
+.acp-empty-orders {
+    text-align: center;
+    padding: 40px;
+    color: #999;
+}
+.acp-empty-orders p {
+    margin-top: 10px;
+    font-size: 16px;
+    font-family: 'Quicksand', sans-serif;
+}
+
+/* --- RESPONSIVE CHO ORDER --- */
+@media (max-width: 768px) {
+    .acp-account-container {
+        flex-direction: column;
+    }
+    
+    .acp-divider {
+        width: 100%;
+        height: 1px;
+        margin: 20px 0;
+    }
+
+    .acp-main-content {
+        margin: 20px;
+    }
+
+    .acp-nav-background {
+        height: 300px;
+    }
+    
+    .acp-user-avatar {
+        width: 100px;
+        height: 100px;
+    }
+
+    .acp-gender {
+        flex-direction: column !important;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .acp-button-group {
+        flex-direction: column !important;
+        gap: 15px;
+    }
+
+    .acp-submit-btn, .acp-cancel-btn {
+        width: 100%;
+    }
+
+    /* Mobile Order Card */
+    .acp-card-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+    
+    .acp-header-left {
+        flex-direction: column;
+        gap: 2px;
+    }
+    
+    .acp-order-date {
+        padding-left: 0;
+        border-left: none;
+    }
+
+    .acp-status-badge {
+        align-self: flex-start;
+    }
+}

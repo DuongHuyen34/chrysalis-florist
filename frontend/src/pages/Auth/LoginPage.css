@@ -1,0 +1,78 @@
+/* Typography */
+.title-login {
+  font-family: "Rosarivo", cursive;
+  font-size: 90px;
+  font-weight: 200;
+  color: #FAF3DD;
+  line-height: 0.9;
+  margin-bottom: 20px;
+}
+
+.subtitle-login {
+  font-family: "Alegreya", serif;
+  font-size: 48px;
+  font-weight: 300;
+  color: #FAF3DD;
+  line-height: 1;
+  margin-bottom: 60px;
+}
+
+/* Buttons */
+.button-group-login {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  width: 100%;
+}
+
+.btn-login {
+  padding: 16px 24px;
+  border-radius: 8px;
+  font-family: "Quicksand", sans-serif;
+  font-size: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.btn-login.login-primary {
+  background: #DAEFDE;
+  color: #4A2B29;
+}
+
+.btn-login.login-primary:hover {
+  background: #B2D4B9;
+  transform: translateY(-2px);
+}
+
+.btn-login.login-secondary {
+  background: transparent;
+  border: 3px solid #FAF3DD;
+  color: #FAF3DD;
+}
+
+.btn-login.login-secondary:hover {
+  background: rgba(239, 227, 200, 0.3);
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .right-panel {
+    width: 100%;
+  }
+  
+  .title-login {
+    font-size: 60px;
+  }
+  
+  .subtitle-login {
+    font-size: 36px;
+  }
+  
+  .btn-login {
+    font-size: 20px;
+  }
+}

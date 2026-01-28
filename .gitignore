@@ -1,0 +1,22 @@
+# Bỏ qua thư viện nặng
+node_modules/
+*/node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Bỏ qua file môi trường chứa mật khẩu
+.env
+backend/.env
+frontend/.env
+
+# Bỏ qua các file hệ thống và build
+.DS_Store
+dist/
+build/
+coverage/
+.vscode/
+
+# Bỏ qua file 3D model nặng
+*.glb
+*.gltf
+backend/public/3d_models/

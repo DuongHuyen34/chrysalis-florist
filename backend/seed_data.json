@@ -1,0 +1,170 @@
+{
+  "categories": [
+    { "_id": "664300000000000000000001", "name": "Hoa Hồng", "slug": "hoa-hong", "iconUrl": "https://placehold.co/100x100/C62828/FFFFFF?text=R" },
+    { "_id": "664300000000000000000002", "name": "Lan Cảnh", "slug": "lan-canh", "iconUrl": "https://placehold.co/100x100/1565C0/FFFFFF?text=L" },
+    { "_id": "664300000000000000000003", "name": "Xương Rồng & Sen Đá", "slug": "xuong-rong", "iconUrl": "https://placehold.co/100x100/795548/FFFFFF?text=X" },
+    { "_id": "664300000000000000000004", "name": "Cây Ăn Quả", "slug": "cay-an-qua", "iconUrl": "https://placehold.co/100x100/FF9800/FFFFFF?text=Q" },
+    { "_id": "664300000000000000000005", "name": "Hạt Giống", "slug": "hat-giong", "iconUrl": "https://placehold.co/100x100/4CAF50/FFFFFF?text=H" }
+  ],
+  "users": [
+    { 
+      "_id": "664300000000000000000101", 
+      "name": "Admin Tester", 
+      "email": "admin@test.com", 
+      "password": "$2a$10$Qj2g5Lp0ZqR3QY2zLwY6y.V8mP8tW.gO5J5.E3gH4D6I8c4C8b7a9", 
+      "role": "admin",
+      "address": { "street": "100 Đường Nội Bộ", "city": "TP. Hồ Chí Minh", "phone": "0987123456" }
+    },
+    { 
+      "_id": "664300000000000000000102", 
+      "name": "Khách hàng Mua sắm", 
+      "email": "user@test.com", 
+      "password": "$2a$10$Qj2g5Lp0ZqR3QY2zLwY6y.V8mP8tW.gO5J5.E3gH4D6I8c4C8b7a9", 
+      "role": "user",
+      "address": { "street": "345 Đường Hoa AR", "city": "Hà Nội", "phone": "0912345678" }
+    },
+    { 
+      "_id": "664300000000000000000103", 
+      "name": "User đánh giá A", 
+      "email": "review1@test.com", 
+      "password": "$2a$10$Qj2g5Lp0ZqR3QY2zLwY6y.V8mP8tW.gO5J5.E3gH4D6I8c4C8b7a9", 
+      "role": "user"
+    },
+    { 
+      "_id": "664300000000000000000104", 
+      "name": "User đánh giá B", 
+      "email": "review2@test.com", 
+      "password": "$2a$10$Qj2g5Lp0ZqR3QY2zLwY6y.V8mP8tW.gO5J5.E3gH4D6I8c4C8b7a9", 
+      "role": "user"
+    },
+    { 
+      "_id": "664300000000000000000105", 
+      "name": "User Giỏ hàng", 
+      "email": "cart@test.com", 
+      "password": "$2a$10$Qj2g5Lp0ZqR3QY2zLwY6y.V8mP8tW.gO5J5.E3gH4D6I8c4C8b7a9", 
+      "role": "user"
+    }
+  ],
+  "products": [
+    {
+      "_id": "664300000000000000000201",
+      "name": "Hoa Hồng Leo Đỏ Nhung (AR)",
+      "description": "Giống hoa leo nhập khẩu, có thể xem AR để kiểm tra kích thước trước khi trồng. Rất dễ chăm sóc.",
+      "price": 180000,
+      "category": "664300000000000000000001", 
+      "imageUrl": "https://placehold.co/400x300/C62828/FFFFFF?text=Rose_AR",
+      "model3dUrl": "https://cdn.example.com/models/rose-climber.glb", 
+      "qrCodeUrl": "https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://cdn.example.com/models/rose-climber.glb",
+      "stock": 50,
+      "averageRating": 4.8,
+      "numOfReviews": 2,
+      "reviews": [
+        { "user": "664300000000000000000103", "name": "User đánh giá A", "rating": 5, "comment": "Thật tuyệt vời, tính năng AR rất hữu ích!", "_id": "664300000000000000000301" },
+        { "user": "664300000000000000000104", "name": "User đánh giá B", "rating": 4.5, "comment": "Giá hơi cao nhưng hoa rất đẹp.", "_id": "664300000000000000000302" }
+      ]
+    },
+    {
+      "_id": "664300000000000000000202",
+      "name": "Lan Hồ Điệp Trắng (3D)",
+      "description": "Biểu tượng của sự sang trọng, thích hợp làm quà tặng. Kiểm tra 3D trước khi mua.",
+      "price": 350000,
+      "category": "664300000000000000000002", 
+      "imageUrl": "https://placehold.co/400x300/1565C0/FFFFFF?text=Orchid_3D",
+      "model3dUrl": "https://cdn.example.com/models/phalaenopsis.glb",
+      "stock": 20
+    },
+    {
+      "_id": "664300000000000000000203",
+      "name": "Sen Đá Ngọc Bích",
+      "description": "Kích thước nhỏ gọn, thích hợp đặt bàn làm việc. Không cần tưới nước thường xuyên.",
+      "price": 45000,
+      "category": "664300000000000000000003", 
+      "imageUrl": "https://placehold.co/400x300/795548/FFFFFF?text=Succulent",
+      "model3dUrl": "https://cdn.example.com/models/succulent.glb",
+      "stock": 100
+    },
+    {
+      "_id": "664300000000000000000204",
+      "name": "Cây Chanh Leo Tứ Quý",
+      "description": "Giống chanh leo cho quả quanh năm, cây giống khỏe mạnh.",
+      "price": 95000,
+      "category": "664300000000000000000004", 
+      "imageUrl": "https://placehold.co/400x300/FF9800/FFFFFF?text=PassionFruit",
+      "model3dUrl": "https://cdn.example.com/models/passionfruit.glb",
+      "stock": 30
+    },
+    {
+      "_id": "664300000000000000000205",
+      "name": "Hạt Giống Cải Ngọt",
+      "description": "Gói hạt giống tiêu chuẩn, tỉ lệ nảy mầm cao.",
+      "price": 25000,
+      "category": "664300000000000000000005", 
+      "imageUrl": "https://placehold.co/400x300/4CAF50/FFFFFF?text=Seeds",
+      "model3dUrl": "https://cdn.example.com/models/seed_bag.glb",
+      "stock": 500
+    },
+    { "_id": "664300000000000000000206", "name": "Hoa Hồng Bụi Vàng", "description": "Hương thơm dịu nhẹ, màu vàng rực rỡ.", "price": 150000, "category": "664300000000000000000001", "imageUrl": "https://placehold.co/400x300/FFD700/000000?text=Rose_Y", "model3dUrl": "https://cdn.example.com/models/rose-bush.glb", "stock": 40 },
+    { "_id": "664300000000000000000207", "name": "Lan Vũ Nữ Nâu", "description": "Cây dễ trồng, thích hợp cho người mới bắt đầu.", "price": 220000, "category": "664300000000000000000002", "imageUrl": "https://placehold.co/400x300/8D6E63/FFFFFF?text=Orchid_B", "model3dUrl": "https://cdn.example.com/models/orchid-brown.glb", "stock": 15 },
+    { "_id": "664300000000000000000208", "name": "Lưỡi Hổ Thái", "description": "Hút khí độc, lá khỏe, trang trí nội thất.", "price": 60000, "category": "664300000000000000000003", "imageUrl": "https://placehold.co/400x300/004D40/FFFFFF?text=SnakePlant", "model3dUrl": "https://cdn.example.com/models/snakeplant.glb", "stock": 80 },
+    { "_id": "664300000000000000000209", "name": "Cây Xoài Cát Hòa Lộc", "description": "Giống xoài nổi tiếng, cây ghép nhanh cho trái.", "price": 125000, "category": "664300000000000000000004", "imageUrl": "https://placehold.co/400x300/FF6F00/FFFFFF?text=Mango", "model3dUrl": "https://cdn.example.com/models/mango-tree.glb", "stock": 25 },
+    { "_id": "664300000000000000000210", "name": "Hạt Giống Dưa Leo", "description": "Gieo trồng đơn giản, thu hoạch nhanh.", "price": 20000, "category": "664300000000000000000005", "imageUrl": "https://placehold.co/400x300/33691E/FFFFFF?text=Cucumber", "model3dUrl": "https://cdn.example.com/models/cucumber.glb", "stock": 600 },
+    { "_id": "664300000000000000000211", "name": "Hoa Hồng Anh (AR)", "description": "Hoa cánh đơn màu cam, ra hoa quanh năm.", "price": 135000, "category": "664300000000000000000001", "imageUrl": "https://placehold.co/400x300/FF5722/FFFFFF?text=Rose_O", "model3dUrl": "https://cdn.example.com/models/rose-orange.glb", "stock": 55 },
+    { "_id": "664300000000000000000212", "name": "Lan Phi Điệp Tím", "description": "Loài lan quý hiếm, hoa nở vào mùa xuân.", "price": 450000, "category": "664300000000000000000002", "imageUrl": "https://placehold.co/400x300/9C27B0/FFFFFF?text=Orchid_P", "model3dUrl": "https://cdn.example.com/models/phalaenopsis-p.glb", "stock": 10 },
+    { "_id": "664300000000000000000213", "name": "Bánh Sinh Nhật Xanh", "description": "Sen đá có hình dáng độc đáo, hiếm có.", "price": 85000, "category": "664300000000000000000003", "imageUrl": "https://placehold.co/400x300/4DB6AC/FFFFFF?text=Echeveria", "model3dUrl": "https://cdn.example.com/models/echeveria.glb", "stock": 70 },
+    { "_id": "664300000000000000000214", "name": "Cây Bưởi Da Xanh", "description": "Cây giống đã ra hoa, cam kết ra quả ngay năm đầu.", "price": 155000, "category": "664300000000000000000004", "imageUrl": "https://placehold.co/400x300/00838F/FFFFFF?text=Pomelo", "model3dUrl": "https://cdn.example.com/models/pomelo-tree.glb", "stock": 20 },
+    { "_id": "664300000000000000000215", "name": "Hạt Giống Hoa Hướng Dương", "description": "Hoa lớn, màu vàng tươi, gieo mùa hè.", "price": 30000, "category": "664300000000000000000005", "imageUrl": "https://placehold.co/400x300/FFEB3B/000000?text=Sunflower", "model3dUrl": "https://cdn.example.com/models/sunflower-seed.glb", "stock": 450 },
+    { "_id": "664300000000000000000216", "name": "Hoa Hồng Cổ Sapa", "description": "Hương thơm mạnh, bông lớn, màu hồng cánh sen.", "price": 200000, "category": "664300000000000000000001", "imageUrl": "https://placehold.co/400x300/F48FB1/FFFFFF?text=Rose_Sapa", "model3dUrl": "https://cdn.example.com/models/rose-sapa.glb", "stock": 35 },
+    { "_id": "664300000000000000000217", "name": "Lan Hoàng Thảo", "description": "Cây thân thảo, cần giá thể ẩm.", "price": 290000, "category": "664300000000000000000002", "imageUrl": "https://placehold.co/400x300/66BB6A/FFFFFF?text=Dendrobium", "model3dUrl": "https://cdn.example.com/models/dendrobium.glb", "stock": 12 },
+    { "_id": "664300000000000000000218", "name": "Xương Rồng Tai Thỏ", "description": "Giống dễ thương, phát triển nhanh.", "price": 55000, "category": "664300000000000000000003", "imageUrl": "https://placehold.co/400x300/BDBDBD/000000?text=BunnyEar", "model3dUrl": "https://cdn.example.com/models/bunnyear.glb", "stock": 90 },
+    { "_id": "664300000000000000000219", "name": "Cây Ổi Nữ Hoàng", "description": "Giống ổi không hạt, giòn ngọt.", "price": 85000, "category": "664300000000000000000004", "imageUrl": "https://placehold.co/400x300/4CAF50/FFFFFF?text=Guava", "model3dUrl": "https://cdn.example.com/models/guava.glb", "stock": 40 },
+    { "_id": "664300000000000000000220", "name": "Hạt Giống Rau Muống", "description": "Phổ biến, thu hoạch sau 30 ngày.", "price": 18000, "category": "664300000000000000000005", "imageUrl": "https://placehold.co/400x300/1B5E20/FFFFFF?text=Spinach", "model3dUrl": "https://cdn.example.com/models/spinach.glb", "stock": 700 },
+    { "_id": "664300000000000000000221", "name": "Hoa Hồng Tỷ Muội", "description": "Bông nhỏ, nhiều hoa, thích hợp trồng chậu.", "price": 80000, "category": "664300000000000000000001", "imageUrl": "https://placehold.co/400x300/E91E63/FFFFFF?text=MiniRose", "model3dUrl": "https://cdn.example.com/models/minirose.glb", "stock": 60 },
+    { "_id": "664300000000000000000222", "name": "Lan Giáng Hương", "description": "Hương thơm quyến rũ, cần ánh sáng nhẹ.", "price": 310000, "category": "664300000000000000000002", "imageUrl": "https://placehold.co/400x300/80DEEA/000000?text=Vanda", "model3dUrl": "https://cdn.example.com/models/vanda.glb", "stock": 18 },
+    { "_id": "664300000000000000000223", "name": "Xương Rồng Thân Trụ", "description": "Dễ trồng, có thể đạt chiều cao 1m.", "price": 70000, "category": "664300000000000000000003", "imageUrl": "https://placehold.co/400x300/607D8B/FFFFFF?text=Columnar", "model3dUrl": "https://cdn.example.com/models/columnar.glb", "stock": 65 },
+    { "_id": "664300000000000000000224", "name": "Cây Cam Sành", "description": "Cây giống khỏe, quả ngọt mọng nước.", "price": 145000, "category": "664300000000000000000004", "imageUrl": "https://placehold.co/400x300/FF9800/FFFFFF?text=Orange", "model3dUrl": "https://cdn.example.com/models/orange-tree.glb", "stock": 30 },
+    { "_id": "664300000000000000000225", "name": "Hạt Giống Cà Chua Bi", "description": "Thu hoạch quả nhỏ, ăn sống hoặc salad.", "price": 28000, "category": "664300000000000000000005", "imageUrl": "https://placehold.co/400x300/F44336/FFFFFF?text=Tomato", "model3dUrl": "https://cdn.example.com/models/tomato-seed.glb", "stock": 550 },
+    { "_id": "664300000000000000000226", "name": "Hoa Hồng Trắng (AR)", "description": "Màu trắng tinh khiết, AR sẵn sàng.", "price": 165000, "category": "664300000000000000000001", "imageUrl": "https://placehold.co/400x300/E0E0E0/000000?text=Rose_W", "model3dUrl": "https://cdn.example.com/models/rose-white.glb", "stock": 45 },
+    { "_id": "664300000000000000000227", "name": "Lan Kiều Hồng", "description": "Hoa nhỏ li ti, nở thành chùm.", "price": 270000, "category": "664300000000000000000002", "imageUrl": "https://placehold.co/400x300/E91E63/FFFFFF?text=Orchid_H", "model3dUrl": "https://cdn.example.com/models/orchid-pink.glb", "stock": 14 },
+    { "_id": "664300000000000000000228", "name": "Xương Rồng Bát Tiên", "description": "Có gai, hoa nhiều màu sắc.", "price": 65000, "category": "664300000000000000000003", "imageUrl": "https://placehold.co/400x300/FFC107/000000?text=CrownThorns", "model3dUrl": "https://cdn.example.com/models/crown-thorns.glb", "stock": 75 },
+    { "_id": "664300000000000000000229", "name": "Cây Việt Quất (Blueberry)", "description": "Giống nhập khẩu, cần đất chua.", "price": 220000, "category": "664300000000000000000004", "imageUrl": "https://placehold.co/400x300/3F51B5/FFFFFF?text=Blueberry", "model3dUrl": "https://cdn.example.com/models/blueberry.glb", "stock": 15 },
+    { "_id": "664300000000000000000230", "name": "Hạt Giống Cà Rốt", "description": "Gói lớn, chất lượng cao.", "price": 32000, "category": "664300000000000000000005", "imageUrl": "https://placehold.co/400x300/FF5722/FFFFFF?text=Carrot", "model3dUrl": "https://cdn.example.com/models/carrot-seed.glb", "stock": 400 }
+  ],
+  "orders": [
+    {
+      "_id": "664300000000000000000401",
+      "user": "664300000000000000000102",
+      "orderItems": [
+        { "product": "664300000000000000000201", "name": "Hoa Hồng Leo Đỏ Nhung (AR)", "qty": 1, "price": 180000, "image": "https://placehold.co/50x50", "_id": "664300000000000000000501" }
+      ],
+      "shippingAddress": { "street": "345 Đường Hoa AR", "city": "Hà Nội", "phone": "0912345678" },
+      "totalPrice": 180000,
+      "paymentMethod": "COD",
+      "status": "Shipped",
+      "isPaid": false,
+      "createdAt": "2025-11-01T10:00:00Z"
+    },
+    {
+      "_id": "664300000000000000000402",
+      "user": "664300000000000000000105",
+      "orderItems": [
+        { "product": "664300000000000000000202", "name": "Lan Hồ Điệp Trắng (3D)", "qty": 2, "price": 350000, "image": "https://placehold.co/50x50", "_id": "664300000000000000000502" },
+        { "product": "664300000000000000000205", "name": "Hạt Giống Cải Ngọt", "qty": 1, "price": 25000, "image": "https://placehold.co/50x50", "_id": "664300000000000000000503" }
+      ],
+      "shippingAddress": { "street": "789 Đường Checkout", "city": "Đà Nẵng", "phone": "0909987654" },
+      "totalPrice": 725000,
+      "paymentMethod": "Banking",
+      "status": "Processing",
+      "isPaid": true,
+      "createdAt": "2025-11-15T12:30:00Z"
+    }
+  ],
+  "carts": [
+     {
+      "_id": "664300000000000000000601",
+      "user": "664300000000000000000105",
+      "items": [
+        { "product": "664300000000000000000213", "name": "Bánh Sinh Nhật Xanh", "qty": 1, "price": 85000, "image": "https://placehold.co/50x50", "_id": "664300000000000000000701" }
+      ]
+    }
+  ]
+}

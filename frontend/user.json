@@ -1,0 +1,76 @@
+[
+  { 
+    "_id": { "$oid": "664300000000000000000101" }, 
+    "name": "Admin Tester", 
+    "email": "admin@test.com", 
+    "password": "$2a$10$Qj2g5Lp0ZqR3QY2zLwY6y.V8mP8tW.gO5J5.E3gH4D6I8c4C8b7a9",
+    "role": "admin",
+    "gender": "male",
+    "birthday": { "$date": "1990-01-15T00:00:00.000Z" },
+    "avatar": "",
+    "address": { 
+      "street": "100 Đường Nội Bộ", 
+      "city": "TP. Hồ Chí Minh", 
+      "phone": "0987123456" 
+    }
+  },
+  { 
+    "_id": { "$oid": "664300000000000000000102" }, 
+    "name": "Khách hàng Mua sắm", 
+    "email": "user@test.com", 
+    "password": "$2a$10$Qj2g5Lp0ZqR3QY2zLwY6y.V8mP8tW.gO5J5.E3gH4D6I8c4C8b7a9",
+    "role": "user",
+    "gender": "female",
+    "birthday": { "$date": "1995-06-20T00:00:00.000Z" },
+    "avatar": "",
+    "address": { 
+      "street": "345 Đường Hoa AR", 
+      "city": "Hà Nội", 
+      "phone": "0912345678" 
+    }
+  },
+  { 
+    "_id": { "$oid": "664300000000000000000103" }, 
+    "name": "User đánh giá A", 
+    "email": "review1@test.com", 
+    "password": "$2a$10$Qj2g5Lp0ZqR3QY2zLwY6y.V8mP8tW.gO5J5.E3gH4D6I8c4C8b7a9",
+    "role": "user",
+    "gender": "male",
+    "birthday": { "$date": "1998-03-10T00:00:00.000Z" },
+    "avatar": ""
+  },
+  { 
+    "_id": { "$oid": "664300000000000000000104" }, 
+    "name": "User đánh giá B", 
+    "email": "review2@test.com", 
+    "password": "$2a$10$Qj2g5Lp0ZqR3QY2zLwY6y.V8mP8tW.gO5J5.E3gH4D6I8c4C8b7a9",
+    "role": "user",
+    "gender": "female",
+    "birthday": { "$date": "1997-11-05T00:00:00.000Z" },
+    "avatar": ""
+  },
+  { 
+    "_id": { "$oid": "664300000000000000000105" }, 
+    "name": "User Giỏ hàng", 
+    "email": "cart@test.com", 
+    "password": "$2a$10$Qj2g5Lp0ZqR3QY2zLwY6y.V8mP8tW.gO5J5.E3gH4D6I8c4C8b7a9",
+    "role": "user",
+    "gender": "male",
+    "birthday": { "$date": "2000-09-18T00:00:00.000Z" },
+    "avatar": ""
+  },
+  {
+    "_id": { "$oid": "6937d691531b74050ce43376" },
+    "name": "avc",
+    "email": "t@gmail.com",
+    "password": "$2b$10$T2XWikT56NRUWlMUJExlEeIZoSLD21yfn0DGF0wgIMdH/Jy5f.IZq",
+    "role": "user",
+    "gender": "other",
+    "birthday": { "$date": "2002-12-01T00:00:00.000Z" },
+    "avatar": "",
+    "wishlist": [],
+    "createdAt": { "$date": "2025-12-09T07:58:09.762Z" },
+    "updatedAt": { "$date": "2025-12-09T07:58:09.762Z" },
+    "__v": 0
+  }
+]

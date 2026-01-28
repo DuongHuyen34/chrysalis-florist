@@ -1,0 +1,29 @@
+[
+    {
+      "_id": { "$oid": "664300000000000000000401" },
+      "user": { "$oid": "664300000000000000000102" },
+      "orderItems": [
+        { "product": { "$oid": "664300000000000000000201" }, "name": "Hoa Hồng Leo Đỏ Nhung (AR)", "qty": 1, "price": 180000, "image": "https://placehold.co/50x50", "_id": { "$oid": "664300000000000000000501" } }
+      ],
+      "shippingAddress": { "street": "345 Đường Hoa AR", "city": "Hà Nội", "phone": "0912345678" },
+      "totalPrice": 180000,
+      "paymentMethod": "COD",
+      "status": "Shipped",
+      "isPaid": false,
+      "createdAt": { "$date": "2025-11-01T10:00:00Z" }
+    },
+    {
+      "_id": { "$oid": "664300000000000000000402" },
+      "user": { "$oid": "664300000000000000000105" },
+      "orderItems": [
+        { "product": { "$oid": "664300000000000000000202" }, "name": "Lan Hồ Điệp Trắng (3D)", "qty": 2, "price": 350000, "image": "https://placehold.co/50x50", "_id": { "$oid": "664300000000000000000502" } },
+        { "product": { "$oid": "664300000000000000000205" }, "name": "Hạt Giống Cải Ngọt", "qty": 1, "price": 25000, "image": "https://placehold.co/50x50", "_id": { "$oid": "664300000000000000000503" } }
+      ],
+      "shippingAddress": { "street": "789 Đường Checkout", "city": "Đà Nẵng", "phone": "0909987654" },
+      "totalPrice": 725000,
+      "paymentMethod": "Banking",
+      "status": "Processing",
+      "isPaid": true,
+      "createdAt": { "$date": "2025-11-15T12:30:00Z" }
+    }
+]
